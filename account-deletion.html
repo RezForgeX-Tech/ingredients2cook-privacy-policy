@@ -1,11 +1,17 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn how to request deletion of your Ingredients2Cook account and understand what happens to your data.">
     <title>Account Deletion - Ingredients2Cook</title>
+
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
             background: #f5f7fb;
@@ -14,14 +20,38 @@
             padding: 25px;
             line-height: 1.7;
         }
+
         .container {
             max-width: 750px;
             margin: 30px auto;
-            background: white;
+            background: #fff;
             padding: 30px;
             border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
         }
-        h1, h2 { color: #2457a6; }
+
+        h1, h2 {
+            color: #2457a6;
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            font-size: 20px;
+            margin-top: 30px;
+        }
+
+        p, li {
+            font-size: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
         .button {
             display: inline-block;
             background: #2457a6;
@@ -29,84 +59,173 @@
             padding: 12px 22px;
             border-radius: 7px;
             text-decoration: none;
+            font-weight: bold;
+            margin-top: 10px;
         }
-        li { margin-bottom: 8px; }
+
+        .button:hover {
+            background: #194681;
+        }
+
+        a {
+            color: #2457a6;
+        }
+
+        .note {
+            background: #f0f4fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        footer {
+            margin-top: 35px;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+            font-size: 13px;
+            color: #666;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 12px;
+            }
+
+            .container {
+                padding: 22px;
+                margin: 15px auto;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+        }
     </style>
 </head>
+
 <body>
+
 <div class="container">
 
     <h1>Ingredients2Cook Account Deletion</h1>
 
     <p>
         <strong>Ingredients2Cook</strong>, developed by
-        <strong>RezForgeX Tech</strong>, allows users to
-        request deletion of their accounts and associated data.
+        <strong>RezForgeX Tech</strong>, allows users to request
+        permanent deletion of their accounts and associated personal data.
     </p>
 
     <h2>How to Request Account Deletion</h2>
 
     <ol>
         <li>Click the Request Account Deletion button below.</li>
-        <li>Send your request using the email address registered with Ingredients2Cook.</li>
-        <li>Include "Account Deletion Request" in the subject.</li>
-        <li>Our team will review your request and process the deletion.</li>
+        <li>Send the request using the email address registered with your Ingredients2Cook account.</li>
+        <li>Use "Account Deletion Request" as the email subject.</li>
+        <li>Our team will verify your request and process the account deletion.</li>
     </ol>
 
     <p>
-        You do not need to reinstall the app to request deletion.
-        Never send your password.
+        You do not need to reinstall the app or access your account
+        to submit a deletion request through email.
+        Never include your password in the request.
     </p>
 
     <a class="button"
        href="mailto:rezforgextech@gmail.com?subject=Account%20Deletion%20Request">
-       Request Account Deletion
+        Request Account Deletion
     </a>
 
     <h2>What Data Will Be Deleted?</h2>
 
-    <p>When your account deletion request is processed, the following data will be deleted:</p>
-
-    <ul>
-        <li>Your Firebase Authentication account.</li>
-        <li>Your username, email address and associated user profile.</li>
-        <li>Your saved recipes and favorites stored in your account.</li>
-    </ul>
-
-    <h2>What Data Will Be Retained?</h2>
-
     <p>
-        Some information may remain after account deletion:
+        Once your account deletion request has been verified and processed,
+        the following account information will be deleted:
     </p>
 
     <ul>
-        <li><strong>Reviews and ratings:</strong> Your existing reviews and ratings will remain available. Your displayed username will be replaced with "Deleted User", and your profile image reference will be cleared. The original account identifier remains associated with these records.</li>
-        <li><strong>Feedback:</strong> Feedback submitted to RezForgeX Tech may be retained even after your account is deleted.</li>
-        <li><strong>Local device data:</strong> Grocery lists, recipe search history, cooking sessions and the downloaded AI Recipe Pack are stored on your device. They are not automatically deleted when your account is deleted. They remain until you remove the app's local data or uninstall the app.</li>
+        <li>Your Ingredients2Cook account and authentication record.</li>
+        <li>Your registered email address and username associated with your account.</li>
+        <li>Your account profile information.</li>
+        <li>Your saved recipes and favorites stored in your account.</li>
+    </ul>
+
+    <h2>What Data May Be Retained?</h2>
+
+    <p>
+        Certain information may remain after account deletion for the
+        following purposes:
+    </p>
+
+    <ul>
+        <li>
+            <strong>Reviews and ratings:</strong>
+            Previously submitted reviews and ratings may remain visible.
+            Your displayed username will be changed to "Deleted User",
+            and your profile image reference will be cleared.
+            The original account identifier may remain associated with
+            these records.
+        </li>
+
+        <li>
+            <strong>Feedback:</strong>
+            Feedback previously submitted to RezForgeX Tech may be retained
+            for support and service improvement purposes.
+        </li>
+
+        <li>
+            <strong>Local device data:</strong>
+            Grocery lists, recipe search history, cooking sessions and
+            downloaded AI Recipe Pack files are stored locally on your device.
+            Deleting your account does not automatically remove this data.
+            It remains on your device until you clear the app's data or
+            uninstall the application.
+        </li>
     </ul>
 
     <h2>Data Retention</h2>
 
     <p>
-        Reviews, ratings and submitted feedback are retained as described above.
-        Local app data remains on your device until it is removed.
-        Your Firebase Authentication account, user profile and saved favorites
-        are deleted when your account deletion request is processed.
+        Your account information and saved favorites will be deleted
+        when your deletion request is processed.
     </p>
+
+    <p>
+        Reviews, ratings and feedback may remain as described above.
+        Local data is stored on your device and is not automatically
+        removed through account deletion.
+    </p>
+
+    <div class="note">
+        <strong>Important:</strong>
+        Account deletion removes your Ingredients2Cook account.
+        It does not automatically delete information stored locally
+        on your device.
+    </div>
 
     <h2>Need Help?</h2>
 
     <p>
-        Contact the Ingredients2Cook support team:
-        <a href="mailto:rezforgextech@gmail.com">rezforgextech@gmail.com</a>
+        If you have questions about account deletion, contact our support team:
+    </p>
+
+    <p>
+        <a href="mailto:rezforgextech@gmail.com">
+            rezforgextech@gmail.com
+        </a>
     </p>
 
     <p>
         <a href="https://rezforgex-tech.github.io/ingredients2cook-privacy-policy/">
-            Privacy Policy
+            View Privacy Policy
         </a>
     </p>
 
+    <footer>
+        &copy; 2026 RezForgeX Tech. All rights reserved.
+    </footer>
+
 </div>
+
 </body>
 </html>
+```
